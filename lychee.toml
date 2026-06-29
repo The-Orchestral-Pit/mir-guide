@@ -1,0 +1,34 @@
+# lychee link checker configuration
+# https://lychee.cli.rs/usage/config/
+#
+# Used by the "Link Check" GitHub Actions workflow (.github/workflows/linkcheck.yml).
+# lychee picks this file up automatically from the repository root.
+
+# Quieter output in CI.
+no_progress = true
+
+# Be patient with slow servers, and retry transient failures before giving up.
+# (e.g. TU Wien's IFS server intermittently times out under the default 20s.)
+timeout = 30
+max_retries = 3
+retry_wait_time = 2
+
+# Accepted status codes.
+#   403 — many sites (e.g. Substack newsletters) reject automated requests
+#         with a Forbidden response even though the page is publicly reachable.
+#   429 — rate limiting; the link is valid, we were just throttled.
+accept = ["200", "403", "429"]
+
+# Hosts to skip entirely. These are valid, browser-reachable resources that
+# lychee cannot verify from CI runners, so checking them only produces noise.
+exclude = [
+  # X/Twitter blocks automated link checks outright.
+  "^https?://x\\.com",
+  # Valid HTTPS sites whose TLS chains lychee's bundled root store does not
+  # trust (browsers accept them fine).
+  "^https?://gtcmt\\.gatech\\.edu",
+  "^https?://munichmusiclabs\\.com",
+  # Academia Sinica MAC lab — reachable in a browser but unresolvable /
+  # unreachable from GitHub-hosted runners.
+  "^https?://mac\\.citi\\.sinica\\.edu\\.tw",
+]
