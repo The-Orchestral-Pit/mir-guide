@@ -96,14 +96,14 @@
   verified: 2026-06-10
 
 - name: PAT 463/563 — Music and AI (University of Michigan)
-  url: https://hermandong.com/teaching/pat463_563_fall2025/
-  description: "Open course materials by Herman Dong at the University of Michigan exploring the intersections of music and artificial intelligence, from signal processing to generative models."
+  url: https://hermandong.com/teaching/pat463_563_fall2026/
+  description: "Open course materials by Herman Dong at the University of Michigan exploring the intersections of music and artificial intelligence, from signal processing to generative models. Includes curated readings and links to related courses."
   source_type: academic
   topics: [general-mir, analysis, generation]
   people: [Herman Dong]
   institution: University of Michigan
   added: 2026-06-10
-  verified: 2026-06-10
+  verified: 2026-12-13
 
 - name: PAT 464/564 — Generative AI for Music and Audio Creation (University of Michigan)
   url: https://hermandong.com/teaching/pat464_564_winter2026/
@@ -113,4 +113,60 @@
   people: [Herman Dong]
   institution: University of Michigan
   added: 2026-06-10
-  verified: 2026-06-10
+  verified: 2026-12-13
+
+- name: Connecting Music Audio and Natural Language
+  url: https://mulab-mir.github.io/music-language-tutorial/intro.html
+  description: "Jupyter Book accompanying the ISMIR 2024 tutorial on music-language models, covering text-based music annotation, text-to-music retrieval, and text-to-music generation, with runnable PyTorch notebooks."
+  source_type: academic
+  topics: [general-mir, analysis, generation]
+  people: [Seung Heon Doh, Ilaria Manco, Zachary Novack, Jong Wook Kim, Ke Chen]
+  added: 2026-12-13
+  verified: 2026-12-13
+
+- name: Deep Learning for Music Analysis and Generation (NTU)
+  url: https://affige.github.io/teaching.html
+  description: "Graduate course by Yi-Hsuan Yang at National Taiwan University, taught each fall since 2023. Covers transcription and source separation, symbolic and singing-voice generation, text-to-music, and DDSP; slides are public on GitHub."
+  source_type: academic
+  topics: [general-mir, analysis, generation, transcription, separation]
+  people: [Yi-Hsuan Yang]
+  institution: National Taiwan University
+  added: 2026-12-13
+  verified: 2026-12-13
+
+- name: Digital Signals Theory
+  url: https://brianmcfee.net/dstbook-site/content/intro.html
+  description: "Free online textbook by Brian McFee (NYU) introducing discrete-time signal processing for students of music technology: sampling, the discrete Fourier transform, convolution, and linear filtering. Also published in print by CRC Press."
+  source_type: academic
+  topics: [analysis]
+  people: [Brian McFee]
+  added: 2026-12-13
+  verified: 2026-12-13
+
+- name: Music Classification — Beyond Supervised Learning, Towards Real-world Applications
+  url: https://music-classification.github.io/tutorial/landing-page.html
+  description: "Online book from the ISMIR 2021 tutorial covering music classification with deep learning, semi- and self-supervised learning, and practical issues in deploying models in real-world applications."
+  source_type: academic
+  topics: [general-mir, analysis]
+  people: [Minz Won, Janne Spijkervet, Keunwoo Choi]
+  added: 2026-12-13
+  verified: 2026-12-13
+
+- name: Open-Source Tools & Data for Music Source Separation
+  url: https://source-separation.github.io/tutorial/
+  description: "Online book from the ISMIR 2020 tutorial covering time-frequency masking, evaluation, deep learning approaches, and the MUSDB18 dataset, with hands-on examples using the nussl library."
+  source_type: academic
+  topics: [separation]
+  people: [Ethan Manilow, Prem Seetharaman, Justin Salamon]
+  added: 2026-12-13
+  verified: 2026-12-13
+
+- name: Selected Topics in Deep Learning for Audio, Speech, and Music Processing (FAU)
+  url: https://audiolabs-erlangen.de/fau/professor/mueller/teaching/2026w-dla
+  description: "Lecture series at FAU Erlangen-Nuremberg / AudioLabs (winter term 2026/27) on advanced deep learning for audio, with emphasis on diffusion and flow-matching generative models, dataset curation, and differentiable signal processing. Taught by Meinard Müller with guest lecturers."
+  source_type: academic
+  topics: [analysis, generation, synthesis]
+  people: [Meinard Müller, Stefan Balke, Andreas Brendel, Ben Maman]
+  institution: FAU Erlangen-Nuremberg
+  added: 2026-12-13
+  verified: 2026-12-13
