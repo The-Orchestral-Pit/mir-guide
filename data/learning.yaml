@@ -163,7 +163,7 @@
 
 - name: Selected Topics in Deep Learning for Audio, Speech, and Music Processing (FAU)
   url: https://audiolabs-erlangen.de/fau/professor/mueller/teaching/2026w-dla
-  description: "Lecture series at FAU Erlangen-Nuremberg / AudioLabs (winter term 2026/27) on advanced deep learning for audio, with emphasis on diffusion and flow-matching generative models, dataset curation, and differentiable signal processing. Taught by Meinard Müller with guest lecturers."
+  description: "Lecture series at FAU Erlangen-Nuremberg / AudioLabs (winter term 2026/27) on advanced deep learning for audio, with emphasis on diffusion and flow-matching generative models, dataset curation, and differentiable signal processing. Lectures are given by Meinard Müller and colleagues."
   source_type: academic
   topics: [analysis, generation, synthesis]
   people: [Meinard Müller, Stefan Balke, Andreas Brendel, Ben Maman]
