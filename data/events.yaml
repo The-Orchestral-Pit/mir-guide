@@ -2,6 +2,29 @@
 
 # --- conference ---
 
+- name: AIMC — Conference on AI Music Creativity
+  url: https://aimusiccreativity.org/
+  description: "Annual conference on artificial intelligence in music practice, covering computational creativity, generative systems, performance, and machine listening, with paper and music tracks. Successor to the Musical Metacreation (MuMe) workshop and the CSMC conference."
+  source_type: community
+  event_type: conference
+  region: global
+  recurrence: annual
+  topics: [generation, performance]
+  added: 2026-12-13
+  verified: 2026-12-13
+
+- name: AIMS — AI Music Summit at Berklee
+  url: https://berklee.edu/beatl/aims
+  description: "Artist-centred summit on music and AI hosted by the Berklee Emerging Artistic Technology Lab, bringing together artists, educators, researchers, and technologists through panels, presentations, and performances."
+  source_type: academic
+  event_type: conference
+  region: north-america
+  location: Boston, MA
+  recurrence: annual
+  topics: [generation, performance]
+  added: 2026-12-13
+  verified: 2026-12-13
+
 - name: DAFx — Digital Audio Effects Conference
   url: https://www.dafx.de/
   description: "Annual academic conference on digital audio effects, covering spectral processing, synthesis, spatial audio, and machine learning for audio. Co-located with workshops and demonstrations."
@@ -13,6 +36,17 @@
   added: 2026-05-26
   verified: 2026-05-26
 
+- name: DCASE — Detection and Classification of Acoustic Scenes and Events
+  url: https://dcase.community/
+  description: "Annual workshop and open evaluation challenge on machine listening, covering sound event detection, acoustic scene classification, audio captioning, and audio-language models."
+  source_type: community
+  event_type: conference
+  region: global
+  recurrence: annual
+  topics: [analysis]
+  added: 2026-12-13
+  verified: 2026-12-13
+
 - name: ISMIR — International Society for Music Information Retrieval Conference
   url: https://ismir.net/
   description: "Primary annual conference for music information retrieval research, covering audio analysis, music generation, recommendation, transcription, and related topics. Includes tutorials, workshops, and a lab showcase."
@@ -23,6 +57,17 @@
   topics: [general-mir]
   added: 2026-05-26
   verified: 2026-05-26
+
+- name: SMC — Sound and Music Computing Conference
+  url: https://smcnetwork.org/
+  description: "Annual conference of the Sound and Music Computing Network covering music signal processing, music information retrieval, interactive systems, and computer music, with paper and music tracks."
+  source_type: community
+  event_type: conference
+  region: europe
+  recurrence: annual
+  topics: [general-mir, analysis, synthesis]
+  added: 2026-12-13
+  verified: 2026-12-13
 
 # --- festival ---
 
@@ -52,7 +97,7 @@
 
 - name: Boston AI Music Meetup
   url: https://www.meetup.com/boston-ai-music-meetup/
-  description: "Monthly meetup for AI music researchers and practitioners in the Boston area, organised by Christian Steinmetz. Events are held at MIT Media Lab, Suno, and other Cambridge venues."
+  description: "Monthly meetup for AI music researchers and practitioners in the Boston area, organised by Christian Steinmetz. Events rotate between venues including MIT Media Lab, Suno, Berklee, and MERL."
   source_type: community
   event_type: meetup
   region: north-america
@@ -60,7 +105,7 @@
   recurrence: monthly
   people: [Christian Steinmetz]
   added: 2026-05-23
-  verified: 2026-05-23
+  verified: 2026-12-13
 
 - name: Munich Music Labs
   url: https://lu.ma/munichmusiclabs

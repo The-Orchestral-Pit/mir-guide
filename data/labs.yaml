@@ -26,13 +26,14 @@
 
 - name: COSMOS — Computational Shaping and Modeling of Musical Structures
   url: https://cosmos.isd.kcl.ac.uk/
-  description: "ERC-funded research initiative at King's College London investigating how musical structures affect cardiovascular physiology, with applications in music-based cardiac diagnosis and therapy."
+  description: "Research initiative at King's College London led by Elaine Chew, funded by an ERC Advanced Grant (2019–2025), investigating how musical structures affect cardiovascular physiology, with applications in music-based cardiac diagnosis and therapy."
   source_type: academic
   region: europe
   institution: King's College London
   topics: [analysis]
+  people: [Elaine Chew]
   added: 2026-05-24
-  verified: 2026-05-24
+  verified: 2026-12-13
 
 - name: CP Lab — Institute of Computational Perception
   url: https://www.jku.at/en/institute-of-computational-perception/
@@ -155,6 +156,17 @@
   added: 2026-05-23
   verified: 2026-05-23
 
+- name: G-CLef — Generative Creativity Lab
+  url: https://csd.cmu.edu/people/faculty/chris-donahue
+  description: "Research lab in CMU's Computer Science Department led by Chris Donahue, developing generative AI for music and studying how musicians use it, combining machine learning with HCI research."
+  source_type: academic
+  region: north-america
+  institution: Carnegie Mellon University
+  topics: [generation]
+  people: [Chris Donahue]
+  added: 2026-12-13
+  verified: 2026-12-13
+
 - name: GTCMT — Georgia Tech Center for Music Technology
   url: https://gtcmt.gatech.edu/
   description: "Interdisciplinary centre at Georgia Tech for music technology research and education, covering music computing, interactive systems, and music AI."
@@ -223,16 +235,16 @@
   added: 2026-05-23
   verified: 2026-05-23
 
-- name: Music and AI Lab — Academia Sinica
+- name: Music and AI Lab — NTU
   url: http://mac.citi.sinica.edu.tw/
-  description: "Research lab at Academia Sinica Taiwan's Research Center for IT Innovation, led by Yi-Hsuan Yang. Formerly the Music and Audio Computing Lab, now focused on music AI and generative models."
+  description: "Research lab led by Yi-Hsuan Yang in the Department of Electrical Engineering at National Taiwan University, with a joint appointment at Academia Sinica. Works on music generation and analysis; known for MuseGAN, REMI, and Pop Music Transformer."
   source_type: academic
   region: asia-pacific
-  institution: Academia Sinica
+  institution: National Taiwan University / Academia Sinica
   topics: [general-mir, generation, analysis]
   people: [Yi-Hsuan Yang]
   added: 2026-05-23
-  verified: 2026-05-23
+  verified: 2026-12-13
 
 - name: SMC Lab — NUS
   url: https://smcnus.org/
@@ -258,23 +270,33 @@
 
 - name: Google DeepMind — Magenta
   url: https://magenta.tensorflow.org/
-  description: "Google's research project exploring generative models for music and art, producing tools such as MusicVAE, NSynth, and Magenta Studio. Part of the broader Google DeepMind organisation."
+  description: "Google DeepMind research project exploring generative models for music and art, producing tools such as MusicVAE, NSynth, Magenta Studio, and the open-weights Magenta RealTime live music model."
   source_type: industry
   institution: Google DeepMind
   topics: [generation, synthesis]
   people: [Doug Eck, Adam Roberts]
   added: 2026-05-23
-  verified: 2026-05-23
+  verified: 2026-12-13
 
 - name: Meta FAIR — Audiocraft
-  url: https://ai.meta.com/research/
-  description: "Audio AI research team within Meta Fundamental AI Research responsible for MusicGen, AudioCraft, and EnCodec. Publishes models and code as open source."
+  url: https://ai.meta.com/resources/models-and-libraries/audiocraft/
+  description: "Audio AI research team within Meta Fundamental AI Research responsible for MusicGen, AudioGen, and EnCodec, released together as the AudioCraft library. Publishes models and code as open source."
   source_type: industry
   institution: Meta
   topics: [generation, synthesis]
   people: [Alexandre Défossez, Jade Copet]
   added: 2026-05-23
-  verified: 2026-05-23
+  verified: 2026-12-13
+
+- name: Sony AI — Music and Sound
+  url: https://ai.sony/projects/music_and_sound
+  description: "Music and sound research within Sony AI's AI for Creators flagship, led by Yuki Mitsufuji. Work spans source separation, music generation and editing, sound effects generation, and training-data attribution and watermarking for creators' rights."
+  source_type: industry
+  institution: Sony AI
+  topics: [separation, generation, analysis]
+  people: [Yuki Mitsufuji]
+  added: 2026-12-13
+  verified: 2026-12-13
 
 - name: Sony CSL Paris — Music Team
   url: https://cslmusicteam.sony.fr/
