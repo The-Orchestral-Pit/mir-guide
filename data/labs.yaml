@@ -289,7 +289,7 @@
   verified: 2026-12-13
 
 - name: Sony AI — Music and Sound
-  url: https://ai.sony/projects/music_and_sound
+  url: https://sony.github.io/creativeai/
   description: "Music and sound research within Sony AI's AI for Creators flagship, led by Yuki Mitsufuji. Work spans source separation, music generation and editing, sound effects generation, and training-data attribution and watermarking for creators' rights."
   source_type: industry
   institution: Sony AI
