@@ -4,8 +4,8 @@
 
 - name: AIMC — Conference on AI Music Creativity
   url: https://aimusiccreativity.org/
-  description: "Annual academic conference on artificial intelligence in music practice, covering computational creativity, generative systems, performance, and machine listening, with paper and music tracks. Formed from the Musical Metacreation workshop and the CSMC conference; the 2026 edition was hosted by TU Berlin."
-  source_type: academic
+  description: "Annual conference on artificial intelligence in music practice, covering computational creativity, generative systems, performance, and machine listening, with paper and music tracks. Successor to the Musical Metacreation (MuMe) workshop and the CSMC conference."
+  source_type: community
   event_type: conference
   region: global
   recurrence: annual
@@ -15,7 +15,7 @@
 
 - name: AIMS — AI Music Summit at Berklee
   url: https://berklee.edu/beatl/aims
-  description: "Artist-centred summit on music and AI hosted by the Berklee Emerging Artistic Technology Lab, bringing together artists, educators, researchers, and technologists through panels, presentations, and performances. First held in June 2026; the next edition is scheduled for April 2027."
+  description: "Artist-centred summit on music and AI hosted by the Berklee Emerging Artistic Technology Lab, bringing together artists, educators, researchers, and technologists through panels, presentations, and performances."
   source_type: academic
   event_type: conference
   region: north-america
@@ -38,7 +38,7 @@
 
 - name: DCASE — Detection and Classification of Acoustic Scenes and Events
   url: https://dcase.community/
-  description: "Annual workshop and open evaluation challenge on machine listening, covering sound event detection, acoustic scene classification, audio captioning, and audio-language models. Relevant to MIR researchers working on general audio analysis."
+  description: "Annual workshop and open evaluation challenge on machine listening, covering sound event detection, acoustic scene classification, audio captioning, and audio-language models."
   source_type: community
   event_type: conference
   region: global
@@ -60,7 +60,7 @@
 
 - name: SMC — Sound and Music Computing Conference
   url: https://smcnetwork.org/
-  description: "Annual conference of the Sound and Music Computing Network covering music signal processing, music information retrieval, interactive systems, and computer music, with paper and music tracks. The 2026 edition in Zagreb included a winter school."
+  description: "Annual conference of the Sound and Music Computing Network covering music signal processing, music information retrieval, interactive systems, and computer music, with paper and music tracks."
   source_type: community
   event_type: conference
   region: europe

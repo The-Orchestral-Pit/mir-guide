@@ -158,7 +158,7 @@
 
 - name: G-CLef — Generative Creativity Lab
   url: https://csd.cmu.edu/people/faculty/chris-donahue
-  description: "Research lab in the Computer Science Department at Carnegie Mellon University led by Chris Donahue, developing generative AI for music and studying how it is used in creative practice, combining machine learning with HCI and sociotechnical research."
+  description: "Research lab in CMU's Computer Science Department led by Chris Donahue, developing generative AI for music and studying how musicians use it, combining machine learning with HCI research."
   source_type: academic
   region: north-america
   institution: Carnegie Mellon University
@@ -235,9 +235,9 @@
   added: 2026-05-23
   verified: 2026-05-23
 
-- name: Music and AI Lab — Yi-Hsuan Yang
+- name: Music and AI Lab — NTU
   url: http://mac.citi.sinica.edu.tw/
-  description: "Music AI lab led by Yi-Hsuan Yang, professor of Electrical Engineering at National Taiwan University with a joint appointment at Academia Sinica. Known for MuseGAN, REMI, and Pop Music Transformer; current work covers controllable music generation and singing-voice deepfake detection."
+  description: "Research lab led by Yi-Hsuan Yang in the Department of Electrical Engineering at National Taiwan University, with a joint appointment at Academia Sinica. Works on music generation and analysis; known for MuseGAN, REMI, and Pop Music Transformer."
   source_type: academic
   region: asia-pacific
   institution: National Taiwan University / Academia Sinica
@@ -270,7 +270,7 @@
 
 - name: Google DeepMind — Magenta
   url: https://magenta.tensorflow.org/
-  description: "Google DeepMind research project exploring generative models for music and art, producing tools such as MusicVAE, NSynth, Magenta Studio, and the open-weights Magenta RealTime live music models (v2 released June 2026)."
+  description: "Google DeepMind research project exploring generative models for music and art, producing tools such as MusicVAE, NSynth, Magenta Studio, and the open-weights Magenta RealTime live music model."
   source_type: industry
   institution: Google DeepMind
   topics: [generation, synthesis]

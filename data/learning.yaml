@@ -97,7 +97,7 @@
 
 - name: PAT 463/563 — Music and AI (University of Michigan)
   url: https://hermandong.com/teaching/pat463_563_fall2026/
-  description: "Open course materials by Herman Dong at the University of Michigan exploring the intersections of music and artificial intelligence, from signal processing to generative models. Includes curated readings and links to related courses."
+  description: "Open course materials by Herman Dong at the University of Michigan exploring the intersections of music and artificial intelligence, from signal processing to generative models."
   source_type: academic
   topics: [general-mir, analysis, generation]
   people: [Herman Dong]
@@ -126,7 +126,7 @@
 
 - name: Deep Learning for Music Analysis and Generation (NTU)
   url: https://affige.github.io/teaching.html
-  description: "Graduate course by Yi-Hsuan Yang at National Taiwan University, taught each fall since 2023. Covers transcription and source separation, symbolic and singing-voice generation, text-to-music, and DDSP; slides are public on GitHub."
+  description: "Graduate course by Yi-Hsuan Yang at National Taiwan University, taught each fall since 2023. Covers transcription and source separation, symbolic and singing-voice generation, text-to-music, and DDSP, with public slides."
   source_type: academic
   topics: [general-mir, analysis, generation, transcription, separation]
   people: [Yi-Hsuan Yang]
@@ -136,7 +136,7 @@
 
 - name: Digital Signals Theory
   url: https://brianmcfee.net/dstbook-site/content/intro.html
-  description: "Free online textbook by Brian McFee (NYU) introducing discrete-time signal processing for students of music technology: sampling, the discrete Fourier transform, convolution, and linear filtering. Also published in print by CRC Press."
+  description: "Free online textbook by Brian McFee (NYU) introducing discrete-time signal processing for students of music technology: sampling, the discrete Fourier transform, convolution, and linear filtering. Also available in print."
   source_type: academic
   topics: [analysis]
   people: [Brian McFee]
@@ -163,10 +163,10 @@
 
 - name: Selected Topics in Deep Learning for Audio, Speech, and Music Processing (FAU)
   url: https://audiolabs-erlangen.de/fau/professor/mueller/teaching/2026w-dla
-  description: "Lecture series at FAU Erlangen-Nuremberg / AudioLabs (winter term 2026/27) on advanced deep learning for audio, with emphasis on diffusion and flow-matching generative models, dataset curation, and differentiable signal processing. Lectures are given by Meinard Müller and colleagues."
+  description: "AudioLabs lecture series (winter term 2026/27) on advanced deep learning for audio, speech, and music, with emphasis on diffusion and flow-matching generative models, dataset curation, and differentiable signal processing."
   source_type: academic
   topics: [analysis, generation, synthesis]
-  people: [Meinard Müller, Stefan Balke, Andreas Brendel, Ben Maman]
+  people: [Meinard Müller]
   institution: FAU Erlangen-Nuremberg
   added: 2026-12-13
   verified: 2026-12-13
