@@ -157,7 +157,7 @@
   verified: 2026-05-23
 
 - name: G-CLef — Generative Creativity Lab
-  url: https://csd.cmu.edu/people/faculty/chris-donahue
+  url: https://gclef-cmu.org/
   description: "Research lab in CMU's Computer Science Department led by Chris Donahue, developing generative AI for music and studying how musicians use it, combining machine learning with HCI research."
   source_type: academic
   region: north-america
@@ -289,7 +289,7 @@
   verified: 2026-12-13
 
 - name: Sony AI — Music and Sound
-  url: https://ai.sony/projects/music_and_sound
+  url: https://sony.github.io/creativeai/
   description: "Music and sound research within Sony AI's AI for Creators flagship, led by Yuki Mitsufuji. Work spans source separation, music generation and editing, sound effects generation, and training-data attribution and watermarking for creators' rights."
   source_type: industry
   institution: Sony AI
