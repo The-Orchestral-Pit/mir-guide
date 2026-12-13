@@ -50,7 +50,7 @@
 
 - name: Chris Donahue's Site
   url: https://chrisdonahue.com/
-  description: "Personal site of Chris Donahue (CMU), covering research on generative models for music and audio. Includes papers, demos, and technical blog posts."
+  description: "Personal site of Chris Donahue (CMU G-CLef; part-time at Google DeepMind Magenta), covering research on generative models for music and audio. Includes papers, demos, and technical blog posts."
   source_type: academic
   pub_format: blog
   topics: [generation]

@@ -71,12 +71,12 @@
 
 - name: musicinformationretrieval.com
   url: https://musicinformationretrieval.com/
-  description: "Interactive Jupyter notebooks by Iran Roman (CCRMA) covering core MIR topics including feature extraction, beat tracking, chord recognition, and source separation."
+  description: "Interactive Jupyter notebooks covering core MIR topics including feature extraction, beat tracking, chord recognition, and source separation. Created by Steve Tjoa for the CCRMA MIR workshop and maintained by Iran Roman since 2023."
   source_type: academic
   topics: [general-mir, analysis]
-  people: [Iran Roman]
+  people: [Steve Tjoa, Iran Roman]
   added: 2026-05-23
-  verified: 2026-05-23
+  verified: 2026-12-13
 
 - name: The Sound of AI YouTube
   url: https://www.youtube.com/c/ValerioVelardoTheSoundofAI
